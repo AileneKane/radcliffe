@@ -283,14 +283,14 @@ We are grateful to those who shared their experimental climate data with us, all
 \begin{figure}[h]
 \centering
  \includegraphics{../../Analyses/soilmoisture/figures/m5_bbdlofl_commonsp_edited.pdf} 
- \caption{\textbf{Model coefficients from budburst, leafout, and flowering models (with standardized predictors)}  for the most common species (i.e., those at more than one study site). Plot of species effects across all species available in Supplemental Materials, Fig. S3.}
+ \caption{\textbf{Model coefficients from budburst, leafout, and flowering models (with standardized predictors)}  for the most common species (i.e., those at more than one study site). Plot of species effects across all species available in Supplemental Materials, Fig. S2.}
  \label{fig:bblofl}
  \end{figure}
  
 \begin{figure}[h]
 \centering
  \includegraphics{../../Analyses/soilmoisture/figures/curvebbloflform.pdf} 
-  \caption{\textbf{Effects of temperature, soil moisture, and their interaction, summarized by life forms} on budburst (A-C), leafout (D-F), and flowering (G-I) reveal minimal differences in estimated responses to soil moisture (middle column, panels B,E,H). Curves show probability density functions for posterior samples of estimated effects for temperature, soil moisture, and their interaction summarized by species and grouped into four life forms (trees, shrubs, forbs, and grasses). Patterns do appear to vary by life form for temperature (first column) and interactions (third column).  For budburst, temperature effects were more negative for trees compared to shrubs. For leafout, temperature effects were more negative for both trees and grasses compared to shrubs and forbs. Interactions between temperature and moisture effects on leafout, on the other hand, skew more positive for grasses compared to other life-forms.} See also Table S3. Studies in the ExPhen database include only tree and shrub lifeforms for budburst, and only shrub and forb lifeforms for flowering phenophases.
+  \caption{\textbf{Effects of temperature, soil moisture, and their interaction, summarized by life forms} on budburst (A-C), leafout (D-F), and flowering (G-I) reveal minimal differences in estimated responses to soil moisture (middle column, panels B,E,H). Curves show probability density functions for posterior samples of estimated effects for temperature, soil moisture, and their interaction summarized by species and grouped into four life forms (trees, shrubs, forbs, and grasses). Patterns do appear to vary by life form for temperature (first column) and interactions (third column).  For budburst, temperature effects were more negative for trees compared to shrubs. For leafout, temperature effects were more negative for both trees and grasses compared to shrubs and forbs. Interactions between temperature and moisture effects on leafout, on the other hand, skew more positive for grasses compared to other life-forms. See also Table S3. Studies in the ExPhen database include only tree and shrub lifeforms for budburst, and only shrub and forb lifeforms for flowering phenophases.}
  \label{fig:forms}
  \end{figure}
 
